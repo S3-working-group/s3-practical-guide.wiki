@@ -1,0 +1,1 @@
+[Patterns Website](http://patterns.sociocracy30.org) [Project Page in Crowdin](https://crowdin.com/project/sociocracy-30)
