@@ -1,8 +1,8 @@
 ## Proposed Workflow
 
-We upload the current spreadsheet with translations in XSLX-Format into the new posters project on crowdin and set it up so that all languages are properly recognized. <https://support.crowdin.com/csv-xlsx-configuration/#multilingual-spreadsheets>
+We upload the current spreadsheet with translations in XSLX-Format into the new posters project on crowdin and set it up so that all languages are properly recognized. So we would have get all existing translations in Crowdin <https://support.crowdin.com/csv-xlsx-configuration/#multilingual-spreadsheets>
 
-In the long run, it's probably a good idea to create one XLSX file per poster, so that we can provide context to the translators via uploading images of the posters and mapping the texts <https://support.crowdin.com/translation-process-overview/#upload-screenshots> (that would be a tremendous hassle in one large file).
+Then we would create one Google Sheet file per poster, so that it becomes simple to provide context to the translators via uploading images of the posters and mapping the texts <https://support.crowdin.com/translation-process-overview/#upload-screenshots> (that would be a tremendous hassle in one large file). We would download those files as XLSX and import them to Crowdin (see idea for automating this below).
 
 Proposed Source File Format for one Poster (trivial):
 
@@ -11,6 +11,7 @@ Proposed Source File Format for one Poster (trivial):
 | BG_4 Dimensions_EN | Filename of the poster  |
 | Four Dimensions  | Title of the Poster  |
 | ... | ... |
+
 
 
 1. **Tracking changes** When working on the posters, changes would be tracked either in a changelog, or directly in the google sheets that contain the source strings.
